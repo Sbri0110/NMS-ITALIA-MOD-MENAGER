@@ -600,4 +600,4 @@ documentazione.
 
 Dubbi, problemi, segnalazioni e aggiornamenti: **Discord di NMS Italia**.
 
-<https://discord.gg/YNDmEMMRrT>
+<https://discord.gg/skU3KBtJ32>

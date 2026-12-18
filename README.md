@@ -150,10 +150,10 @@ La documentazione completa, con le fonti verificate:
 
 ## Community
 
-Il progetto nasce e vive nel server **NMS Italia** su Discord: supporto,
+Il progetto nasce e vive nel server **GamX Multigaming** su Discord: supporto,
 segnalazioni e aggiornamenti.
 
-### <https://discord.gg/YNDmEMMRrT>
+### <https://discord.gg/skU3KBtJ32>
 
 **Sito del progetto:** <https://sbri0110.github.io/NMS-ITALIA-MOD-MENAGER/>
 

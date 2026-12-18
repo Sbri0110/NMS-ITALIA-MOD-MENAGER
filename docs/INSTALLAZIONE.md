@@ -31,7 +31,7 @@ esiste un programma di installazione, e il codice sorgente non viene
 distribuito né è pubblico.
 
 Scarica il pacchetto **solo** dai canali ufficiali: la pagina delle release e il
-Discord di NMS Italia. Una copia presa altrove non è verificabile.
+Discord di GamX Multigaming. Una copia presa altrove non è verificabile.
 
 ---
 
@@ -215,10 +215,10 @@ l'archivio per intero in una cartella vuota. L'eseguibile ha bisogno delle
 
 ## Serve una mano?
 
-Entra nel **Discord di NMS Italia**: è il posto dove si trovano supporto,
+Entra nel **Discord di GamX Multigaming**: è il posto dove si trovano supporto,
 segnalazioni e aggiornamenti.
 
-<https://discord.gg/YNDmEMMRrT>
+<https://discord.gg/skU3KBtJ32>
 
 Quando chiedi aiuto per un problema, allega il **report diagnostico** che
 il programma esporta dalla sezione Diagnostica: contiene cosa ha verificato

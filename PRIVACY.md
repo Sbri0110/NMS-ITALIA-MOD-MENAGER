@@ -68,7 +68,7 @@ continua a funzionare con la scheda di rete disattivata.
 ### Cosa contiene l'header `User-Agent`
 
 ```
-NMSItalia.ModMenager/1.3.0 (Windows; +https://discord.gg/YNDmEMMRrT)
+NMSItalia.ModMenager/1.3.0 (Windows; +https://discord.gg/skU3KBtJ32)
 ```
 
 Sono tre informazioni: il nome del programma, la sua versione e un indirizzo
@@ -224,9 +224,9 @@ corretta.
 ## 9. Contatti
 
 Per domande su questa informativa, segnalazioni o chiarimenti, entra nel
-**Discord di NMS Italia**:
+**Discord di GamX Multigaming**:
 
-<https://discord.gg/YNDmEMMRrT>
+<https://discord.gg/skU3KBtJ32>
 
 ---
 

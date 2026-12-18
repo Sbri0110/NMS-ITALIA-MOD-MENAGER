@@ -248,9 +248,9 @@ Il software **non**:
 ## Segnalazioni
 
 Per segnalare un problema di sicurezza, **non aprire una segnalazione
-pubblica**. Contatta privatamente la community sul Discord di NMS Italia:
+pubblica**. Contatta privatamente la community sul Discord di GamX Multigaming:
 
-<https://discord.gg/YNDmEMMRrT>
+<https://discord.gg/skU3KBtJ32>
 
 Descrivi il problema in privato e attendi che sia stato valutato prima di
 renderlo pubblico. Un problema di sicurezza pubblicato prima che esista una
